@@ -6,7 +6,7 @@
 
 Professionally, I build backend and full-stack systems on .NET. That work lives in private codebases, so this profile shows the other half: what I build and study in my own time. Lately that means offline-first iPhone apps, small .NET projects that put LLM tooling to practical use, and a few browser games.
 
-[Website](https://aravindmarri.com) · [Blog](https://blogs.aravindmarri.com) · [LinkedIn](https://www.linkedin.com/in/marriaravind/)
+[Website](https://aravindmarri.com) · [Blog](https://blogs.aravindmarri.com)
 
 ## Engineering expertise
 
@@ -88,6 +88,6 @@ I build in the open and try to be exact about what a project can and cannot do. 
 
 Everything listed here is my own work. Contributions to other people's projects will be listed separately as they land.
 
-## Get in touch
+## Elsewhere
 
-The best way to reach me is [LinkedIn](https://www.linkedin.com/in/marriaravind/). More about my work is at [aravindmarri.com](https://aravindmarri.com), and I write about .NET and AI engineering at [blogs.aravindmarri.com](https://blogs.aravindmarri.com).
+More about my work is at [aravindmarri.com](https://aravindmarri.com), and I write about .NET and AI engineering at [blogs.aravindmarri.com](https://blogs.aravindmarri.com).
