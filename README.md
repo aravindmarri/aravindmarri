@@ -86,13 +86,17 @@ A minimal Model Context Protocol server shown in two hosting styles, stdio and S
 
 I build in the open and try to be exact about what a project can and cannot do. The two iOS apps each keep a status document that separates what has been tested from what has not. ScrollVow and mcp-csharp-weather are MIT-licensed, and issues and pull requests are welcome on both.
 
-Everything listed above is my own work. Contributions to other people's projects are listed below.
+The projects above are my own work. Contributions to other people's projects are listed below.
 
-### Contributions to other projects
+## Contributions to other projects
 
-| Project | Contribution | Status |
-| :-- | :-- | :-- |
-| [jwt-dotnet/jwt](https://github.com/jwt-dotnet/jwt), a JWT library for .NET | [#636](https://github.com/jwt-dotnet/jwt/pull/636): fixed `AddJwtEncoder` and `AddJwtDecoder<TFactory>` silently using each other's algorithm factory depending on registration order ([#623](https://github.com/jwt-dotnet/jwt/issues/623)), with regression and ASP.NET Core integration tests | Merged December 2026, ships in JWT.Extensions.DependencyInjection 5.0.0 |
+### [jwt-dotnet/jwt](https://github.com/jwt-dotnet/jwt)
+
+*C# · .NET · Dependency injection*
+
+Fixed [issue #623](https://github.com/jwt-dotnet/jwt/issues/623) in JWT.Extensions.DependencyInjection. `AddJwtEncoder(...)` and `AddJwtDecoder<TFactory>()` both registered the shared `IAlgorithmFactory`, so whichever was called first chose the algorithm for both, and a decoder could reject valid tokens. The fix gives the encoder and the decoder their own factories and adds regression tests for both registration orders.
+
+**Status:** [PR #636](https://github.com/jwt-dotnet/jwt/pull/636) merged on 4 December 2026. It will ship in JWT.Extensions.DependencyInjection 5.0.0, which is not released yet.
 
 ## Elsewhere
 
