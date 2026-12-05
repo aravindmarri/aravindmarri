@@ -86,7 +86,13 @@ A minimal Model Context Protocol server shown in two hosting styles, stdio and S
 
 I build in the open and try to be exact about what a project can and cannot do. The two iOS apps each keep a status document that separates what has been tested from what has not. ScrollVow and mcp-csharp-weather are MIT-licensed, and issues and pull requests are welcome on both.
 
-Everything listed here is my own work. Contributions to other people's projects will be listed separately as they land.
+Everything listed above is my own work. Contributions to other people's projects are listed below.
+
+### Contributions to other projects
+
+| Project | Contribution | Status |
+| :-- | :-- | :-- |
+| [jwt-dotnet/jwt](https://github.com/jwt-dotnet/jwt), a JWT library for .NET | [#636](https://github.com/jwt-dotnet/jwt/pull/636): fixed `AddJwtEncoder` and `AddJwtDecoder<TFactory>` silently using each other's algorithm factory depending on registration order ([#623](https://github.com/jwt-dotnet/jwt/issues/623)), with regression and ASP.NET Core integration tests | Merged December 2026, ships in JWT.Extensions.DependencyInjection 5.0.0 |
 
 ## Elsewhere
 
