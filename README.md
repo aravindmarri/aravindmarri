@@ -98,6 +98,14 @@ Fixed [issue #623](https://github.com/jwt-dotnet/jwt/issues/623) in JWT.Extensio
 
 **Status:** [PR #636](https://github.com/jwt-dotnet/jwt/pull/636) merged on 4 December 2026. It will ship in JWT.Extensions.DependencyInjection 5.0.0, which is not released yet.
 
+### [assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui)
+
+*TypeScript · Node.js · CLI*
+
+Fixed items 2–4 of [issue #11137](https://github.com/assistant-ui/assistant-ui/issues/11137) in the setup-agent CLI. `setup-agent env` emptied `.env.local` and then wrote into it after taking a one-time API key from the server, so a failed write could lose the existing variables and the key. On Windows that step always failed. The fix writes a temporary file beside it and renames it into place, keeps the key recoverable if the write fails, updates every duplicate line for the key instead of only the first, and accepts `https://[::1]` setup URLs. Each change has a regression test.
+
+**Status:** [PR #11151](https://github.com/assistant-ui/assistant-ui/pull/11151) merged on 7 December 2026. It will ship in the next setup-agent release, which is not released yet.
+
 ## Elsewhere
 
 More about my work is at [aravindmarri.com](https://aravindmarri.com), and I write about .NET and AI engineering at [blogs.aravindmarri.com](https://blogs.aravindmarri.com).
