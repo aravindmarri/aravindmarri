@@ -86,7 +86,25 @@ A minimal Model Context Protocol server shown in two hosting styles, stdio and S
 
 I build in the open and try to be exact about what a project can and cannot do. The two iOS apps each keep a status document that separates what has been tested from what has not. ScrollVow and mcp-csharp-weather are MIT-licensed, and issues and pull requests are welcome on both.
 
-Everything listed here is my own work. Contributions to other people's projects will be listed separately as they land.
+The projects above are my own work. Contributions to other people's projects are listed below.
+
+## Contributions to other projects
+
+### [jwt-dotnet/jwt](https://github.com/jwt-dotnet/jwt)
+
+*C# · .NET · Dependency injection*
+
+Fixed [issue #623](https://github.com/jwt-dotnet/jwt/issues/623) in JWT.Extensions.DependencyInjection. `AddJwtEncoder(...)` and `AddJwtDecoder<TFactory>()` both registered the shared `IAlgorithmFactory`, so whichever was called first chose the algorithm for both, and a decoder could reject valid tokens. The fix gives the encoder and the decoder their own factories and adds regression tests for both registration orders.
+
+**Status:** [PR #636](https://github.com/jwt-dotnet/jwt/pull/636) merged on 4 December 2026. It will ship in JWT.Extensions.DependencyInjection 5.0.0, which is not released yet.
+
+### [assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui)
+
+*TypeScript · Node.js · CLI*
+
+Fixed items 2–4 of [issue #11137](https://github.com/assistant-ui/assistant-ui/issues/11137) in the setup-agent CLI. `setup-agent env` emptied `.env.local` and then wrote into it after taking a one-time API key from the server, so a failed write could lose the existing variables and the key. On Windows that step always failed. The fix writes a temporary file beside it and renames it into place, keeps the key recoverable if the write fails, updates every duplicate line for the key instead of only the first, and accepts `https://[::1]` setup URLs. Each change has a regression test.
+
+**Status:** [PR #11151](https://github.com/assistant-ui/assistant-ui/pull/11151) merged on 7 December 2026. It will ship in the next setup-agent release, which is not released yet.
 
 ## Elsewhere
 
