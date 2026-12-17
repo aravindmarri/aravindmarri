@@ -96,7 +96,7 @@ The projects above are my own work. Contributions to other people's projects are
 
 Fixed [issue #623](https://github.com/jwt-dotnet/jwt/issues/623) in JWT.Extensions.DependencyInjection. `AddJwtEncoder(...)` and `AddJwtDecoder<TFactory>()` both registered the shared `IAlgorithmFactory`, so whichever was called first chose the algorithm for both, and a decoder could reject valid tokens. The fix gives the encoder and the decoder their own factories and adds regression tests for both registration orders.
 
-**Status:** [PR #636](https://github.com/jwt-dotnet/jwt/pull/636) merged on 4 December 2026. It will ship in JWT.Extensions.DependencyInjection 5.0.0, which is not released yet.
+**Status:** [PR #636](https://github.com/jwt-dotnet/jwt/pull/636) merged on 4 December 2026 and released the same day in [JWT.Extensions.DependencyInjection 5.0.0](https://github.com/jwt-dotnet/jwt/releases/tag/20261204.1).
 
 ### [assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui)
 
